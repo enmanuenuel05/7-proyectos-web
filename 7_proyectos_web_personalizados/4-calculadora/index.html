@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora Interactiva - Proyecto 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calc-wrapper">
+    <a href="../index.html" class="back">← Volver al menú</a>
+    <div class="calculator">
+      <div class="screen">
+        <div id="history" class="history"></div>
+        <div id="display" class="display">0</div>
+      </div>
+      <div class="keys">
+        <button class="fn" data-action="clear">C</button>
+        <button class="fn" data-action="back">⌫</button>
+        <button class="op" data-val="%">%</button>
+        <button class="op" data-val="/">÷</button>
+
+        <button data-val="7">7</button>
+        <button data-val="8">8</button>
+        <button data-val="9">9</button>
+        <button class="op" data-val="*">×</button>
+
+        <button data-val="4">4</button>
+        <button data-val="5">5</button>
+        <button data-val="6">6</button>
+        <button class="op" data-val="-">−</button>
+
+        <button data-val="1">1</button>
+        <button data-val="2">2</button>
+        <button data-val="3">3</button>
+        <button class="op" data-val="+">+</button>
+
+        <button data-val="0" class="zero">0</button>
+        <button data-val=".">.</button>
+        <button class="eq" data-action="equals">=</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

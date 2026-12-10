@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Neón - Proyecto 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top-bar">
+      <a href="../index.html" class="back">← Volver</a>
+      <h1>Snake Neón</h1>
+    </header>
+    <div class="hud">
+      <div>Puntos: <strong id="score">0</strong></div>
+      <div>Récord: <strong id="highScore">0</strong></div>
+      <select id="speedSelect" aria-label="Dificultad">
+        <option value="140">Lento</option>
+        <option value="100" selected>Normal</option>
+        <option value="65">Rápido</option>
+      </select>
+    </div>
+    <div class="board-wrapper">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlayTitle">¿Listo para jugar?</h2>
+        <p id="overlayMsg">Usa las flechas o WASD para moverte</p>
+        <button id="startBtn">Iniciar Partida</button>
+      </div>
+    </div>
+    <div class="mobile-controls">
+      <button data-dir="UP">▲</button>
+      <div>
+        <button data-dir="LEFT">◀</button>
+        <button data-dir="DOWN">▼</button>
+        <button data-dir="RIGHT">▶</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

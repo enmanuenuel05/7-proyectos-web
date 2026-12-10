@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Tareas - Proyecto 5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="todo-app">
+    <a href="../index.html" class="back">← Volver al menú</a>
+    <h1>Mis Tareas</h1>
+    <form id="todoForm" class="input-group">
+      <input type="text" id="taskInput" placeholder="Nueva tarea..." required />
+      <select id="prioritySelect">
+        <option value="media">Media</option>
+        <option value="alta">Alta</option>
+        <option value="baja">Baja</option>
+      </select>
+      <button type="submit">Agregar</button>
+    </form>
+    <div class="filters">
+      <button data-filter="all" class="active">Todas</button>
+      <button data-filter="pending">Pendientes</button>
+      <button data-filter="done">Completadas</button>
+    </div>
+    <ul id="taskList" class="task-list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

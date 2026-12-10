@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+body { background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 1rem; }
+.container { background: #1e293b; padding: 2rem; border-radius: 16px; width: 100%; max-width: 480px; }
+.back { color: #38bdf8; text-decoration: none; font-size: 0.9rem; }
+h1 { margin: 0.6rem 0 1.2rem; font-size: 1.5rem; color: #38bdf8; }
+.mode-switch { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.mode-switch button { flex: 1; padding: 0.6rem; border: 1px solid #334155; background: #0f172a; color: #94a3b8; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.mode-switch button.active { background: #38bdf8; color: #0f172a; border-color: #38bdf8; }
+label { display: block; margin-bottom: 0.4rem; font-size: 0.9rem; color: #cbd5e1; }
+textarea { width: 100%; background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 0.75rem; color: #f8fafc; font-size: 1rem; margin-bottom: 1rem; resize: vertical; }
+.slider-row { margin-bottom: 1rem; }
+input[type="range"] { width: 100%; accent-color: #38bdf8; }
+.copy-btn { width: 100%; padding: 0.75rem; background: #10b981; color: #052e16; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; }

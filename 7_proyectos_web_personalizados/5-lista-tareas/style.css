@@ -1,0 +1,19 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+body { background: #0f172a; color: #f8fafc; display: flex; justify-content: center; padding: 2.5rem 1rem; }
+.todo-app { background: #1e293b; width: 100%; max-width: 520px; padding: 1.8rem; border-radius: 16px; height: fit-content; }
+.back { color: #38bdf8; text-decoration: none; font-size: 0.9rem; }
+h1 { margin: 0.5rem 0 1.2rem; font-size: 1.6rem; }
+.input-group { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+input, select { background: #0f172a; border: 1px solid #334155; color: #f8fafc; padding: 0.65rem; border-radius: 8px; }
+input { flex: 1; }
+button[type="submit"] { background: #38bdf8; color: #0f172a; border: none; padding: 0 1rem; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.filters { display: flex; gap: 0.4rem; margin-bottom: 1rem; }
+.filters button { flex: 1; background: #0f172a; color: #94a3b8; border: 1px solid #334155; padding: 0.45rem; border-radius: 6px; cursor: pointer; }
+.filters button.active { background: #334155; color: #f8fafc; }
+.task-list { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+.task-item { display: flex; justify-content: space-between; align-items: center; background: #0f172a; padding: 0.75rem 1rem; border-radius: 10px; border-left: 4px solid #38bdf8; }
+.task-item.alta { border-left-color: #f43f5e; }
+.task-item.baja { border-left-color: #10b981; }
+.task-item.done span { text-decoration: line-through; opacity: 0.55; }
+.task-item span { cursor: pointer; flex: 1; }
+.del-btn { background: transparent; border: none; color: #f43f5e; font-size: 1.1rem; cursor: pointer; padding-left: 0.6rem; }

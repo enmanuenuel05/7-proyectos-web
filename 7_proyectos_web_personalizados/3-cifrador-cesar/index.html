@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cifrador César - Proyecto 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <a href="../index.html" class="back">← Volver al menú</a>
+    <h1>Cifrador César en Español</h1>
+    <div class="mode-switch">
+      <button id="encodeMode" class="active">Cifrar (+)</button>
+      <button id="decodeMode">Descifrar (-)</button>
+    </div>
+    <label for="inputText">Mensaje original:</label>
+    <textarea id="inputText" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+
+    <div class="slider-row">
+      <label for="shiftRange">Desplazamiento: <strong id="shiftVal">3</strong></label>
+      <input type="range" id="shiftRange" min="1" max="26" value="3" />
+    </div>
+
+    <label for="outputText">Resultado:</label>
+    <textarea id="outputText" rows="4" readonly placeholder="Aquí aparecerá el resultado..."></textarea>
+    <button id="copyBtn" class="copy-btn">Copiar resultado</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

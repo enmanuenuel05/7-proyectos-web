@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7 Proyectos Web - Versión Personalizada</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); min-height: 100vh; padding: 3rem 1.5rem; }
+    .container { max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 3rem; }
+    header h1 { font-size: 2.3rem; color: var(--accent); margin-bottom: 0.5rem; }
+    header p { color: var(--muted); font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--card); border: 1px solid #334155; border-radius: 14px;
+      padding: 1.5rem; text-decoration: none; color: inherit;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 10px 25px rgba(56,189,248,0.15); }
+    .badge { display: inline-block; background: rgba(56,189,248,0.15); color: var(--accent); font-size: 0.8rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; margin-bottom: 0.8rem; width: fit-content; }
+    .card h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Portafolio: 7 Proyectos con HTML, CSS y JS</h1>
+      <p>Versiones personalizadas con mejoras visuales, persistencia de datos y controles modernos.</p>
+    </header>
+    <div class="grid">
+      <a class="card" href="1-juego-snake/index.html">
+        <div><span class="badge">Proyecto 01</span><h2>1. Juego Snake Neón</h2><p>Con récord guardado en LocalStorage, selector de velocidad y controles táctiles/teclado.</p></div>
+      </a>
+      <a class="card" href="2-cronometro/index.html">
+        <div><span class="badge">Proyecto 02</span><h2>2. Cronómetro con Vueltas</h2><p>Precisión de centésimas de segundo, registro de vueltas (laps) y exportación visual.</p></div>
+      </a>
+      <a class="card" href="3-cifrador-cesar/index.html">
+        <div><span class="badge">Proyecto 03</span><h2>3. Cifrador César Bidireccional</h2><p>Cifrado y descifrado en tiempo real, soporte para ñ y botón de copiado rápido.</p></div>
+      </a>
+      <a class="card" href="4-calculadora/index.html">
+        <div><span class="badge">Proyecto 04</span><h2>4. Calculadora Científica Básica</h2><p>Historial de operaciones recientes, soporte de teclado físico y manejo seguro de errores.</p></div>
+      </a>
+      <a class="card" href="5-lista-tareas/index.html">
+        <div><span class="badge">Proyecto 05</span><h2>5. Gestor de Tareas (To-Do)</h2><p>Prioridades, filtros (todas, pendientes, completadas) y guardado automático en navegador.</p></div>
+      </a>
+      <a class="card" href="6-juego-ahorcado/index.html">
+        <div><span class="badge">Proyecto 06</span><h2>6. Juego del Ahorcado + Pistas</h2><p>Dibujo progresivo en Canvas HTML5, sistema de pistas temáticas y teclado interactivo.</p></div>
+      </a>
+      <a class="card" href="7-paleta-colores/index.html">
+        <div><span class="badge">Proyecto 07</span><h2>7. Generador de Paletas Pro</h2><p>Bloqueo individual de colores, copiado de código HEX al hacer clic y atajo con barra espaciadora.</p></div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

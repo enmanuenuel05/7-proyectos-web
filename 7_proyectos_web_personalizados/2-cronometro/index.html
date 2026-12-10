@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cronómetro con Vueltas - Proyecto 2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <a href="../index.html" class="back">← Volver al menú</a>
+    <h1>Cronómetro Digital</h1>
+    <div class="dial">
+      <div id="display">00:00.00</div>
+    </div>
+    <div class="controls">
+      <button id="toggleBtn" class="primary">Iniciar</button>
+      <button id="lapBtn" disabled>Vuelta</button>
+      <button id="resetBtn">Reiniciar</button>
+    </div>
+    <ul id="lapsList" class="laps"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
